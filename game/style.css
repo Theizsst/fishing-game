@@ -1,0 +1,54 @@
+/* Aurora Ice page shell: the lake fills the window, controls sit below. */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #04101f;
+  color: #cfe8f8;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+#wrap {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px;
+  background:
+    radial-gradient(1100px 480px at 50% -10%, rgba(64, 220, 190, 0.16), transparent 65%),
+    radial-gradient(900px 500px at 85% 110%, rgba(64, 140, 255, 0.12), transparent 65%),
+    #04101f;
+}
+
+#game {
+  width: min(1280px, 100%);
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border-radius: 14px;
+  border: 1px solid rgba(140, 210, 250, 0.35);
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.65), 0 0 0 6px rgba(10, 34, 58, 0.6);
+  cursor: pointer;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+#controls {
+  margin: 0;
+  font-size: 14px;
+  letter-spacing: 0.02em;
+  color: #8fb8d2;
+  text-align: center;
+}
+
+#controls b {
+  color: #ffe9a8;
+  font-weight: 700;
+}
